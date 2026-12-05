@@ -7,3 +7,7 @@ Implement user registration and login using Laravel's existing authentication sy
 
 3. Dashboard Statistics
 Display total users, total orders, and total revenue on the dashboard. Use the existing Laravel API endpoints. Display each statistic in a separate card and show a loading indicator while fetching the data.
+
+
+
+4. Bug Fixing (Checkout)   Investigate the checkout process and identify why orders are not being created when users complete payment. Check the payment callback handler and order creation logic. Fix the issue without changing the existing database schema. Run the relevant tests to verify the fix.   
