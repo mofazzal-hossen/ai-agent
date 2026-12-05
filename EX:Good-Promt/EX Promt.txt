@@ -1,2 +1,4 @@
 1. Product Search   Improve the product search functionality. Allow users to search by product name and category. Add a 300ms debounce to avoid unnecessary API requests. Show a loading indicator while searching and display a message when no products are found.   
 
+2. User Management
+Implement user registration and login using Laravel's existing authentication system. Store the user's name, email, and password. Do not install any new authentication packages.
