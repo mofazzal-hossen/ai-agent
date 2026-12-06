@@ -15,4 +15,10 @@ Display total users, total orders, and total revenue on the dashboard. Use the e
 
 
 
-Improve the payment integration. Ensure payment requests are processed securely. Verify payment status using the payment gateway's server-side verification mechanism. Handle successful, failed, and cancelled payments properly. Prevent duplicate transactions and ensure orders are created only after successful payment verification.
+5. Improve the payment integration. Ensure payment requests are processed securely. Verify payment status using the payment gateway's server-side verification mechanism. Handle successful, failed, and cancelled payments properly. Prevent duplicate transactions and ensure orders are created only after successful payment verification.
+
+
+
+
+
+6. Implement user profile management. Allow authenticated users to view and update their name, email, and profile information. Add proper validation and authorization. Ensure users can only access and modify their own profiles. 
