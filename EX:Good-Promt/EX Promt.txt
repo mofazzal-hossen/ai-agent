@@ -22,3 +22,6 @@ Display total users, total orders, and total revenue on the dashboard. Use the e
 
 
 6. Implement user profile management. Allow authenticated users to view and update their name, email, and profile information. Add proper validation and authorization. Ensure users can only access and modify their own profiles. 
+
+
+7. Improve the admin dashboard analytics. Display total users, total products, total orders, total revenue, and pending orders. Use existing API endpoints. Show each statistic in a separate card with loading indicators, error handling, and responsive layouts.
