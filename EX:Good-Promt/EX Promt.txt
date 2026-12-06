@@ -11,3 +11,8 @@ Display total users, total orders, and total revenue on the dashboard. Use the e
 
 
 4. Bug Fixing (Checkout)   Investigate the checkout process and identify why orders are not being created when users complete payment. Check the payment callback handler and order creation logic. Fix the issue without changing the existing database schema. Run the relevant tests to verify the fix.   
+
+
+
+
+Improve the payment integration. Ensure payment requests are processed securely. Verify payment status using the payment gateway's server-side verification mechanism. Handle successful, failed, and cancelled payments properly. Prevent duplicate transactions and ensure orders are created only after successful payment verification.
